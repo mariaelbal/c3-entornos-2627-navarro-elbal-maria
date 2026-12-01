@@ -1,0 +1,3 @@
+Propiedades autoimplementadas ((Modelo, Matricula, Kilometraje, LitrosCombustible, PrecioDia), y eliminar todos los campos privados con guion bajo y reducir cada propiedad a una sola línea
+
+Encapsulamiento de escritura (private set): Añade el modificador necesario delante de set en las propiedades Kilometraje, LitrosCombustible y PrecioDia para impedir que puedan alterarse directamente desde fuera de la clase (solo deben modificarse a través de RegistrarViaje, Repostar o ActualizarTarifa)
