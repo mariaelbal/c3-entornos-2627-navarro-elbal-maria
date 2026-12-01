@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("refactorizacion2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd20b579b49e667f56cbb3e309ed83faac2286c1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f7b6d972e5c2d7abdcea7c6e211515d21134165")]
 [assembly: System.Reflection.AssemblyProductAttribute("refactorizacion2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("refactorizacion2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
