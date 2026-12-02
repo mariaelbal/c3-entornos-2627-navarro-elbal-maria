@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/refactorizacion3/refactorizacion3.csproj": {}
+    "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/ut3/refactorizacion3/refactorizacion3.csproj": {}
   },
   "projects": {
-    "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/refactorizacion3/refactorizacion3.csproj": {
+    "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/ut3/refactorizacion3/refactorizacion3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/refactorizacion3/refactorizacion3.csproj",
+        "projectUniqueName": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/ut3/refactorizacion3/refactorizacion3.csproj",
         "projectName": "refactorizacion3",
-        "projectPath": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/refactorizacion3/refactorizacion3.csproj",
+        "projectPath": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/ut3/refactorizacion3/refactorizacion3.csproj",
         "packagesPath": "/home/alumno/.nuget/packages/",
-        "outputPath": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/refactorizacion3/obj/",
+        "outputPath": "/home/alumno/c3-entornos-2627-navarro-elbal-maria/cs/ut3/refactorizacion3/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/alumno/.nuget/NuGet/NuGet.Config"
