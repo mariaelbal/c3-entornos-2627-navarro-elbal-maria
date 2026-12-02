@@ -1,4 +1,5 @@
-﻿class Program
+﻿using refactorizacion4;
+class Program
 {
     static void Main()
     {

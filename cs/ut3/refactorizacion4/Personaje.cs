@@ -1,3 +1,5 @@
+namespace refactorizacion4;
+
 public class Personaje
 {
     private string _nombre;
